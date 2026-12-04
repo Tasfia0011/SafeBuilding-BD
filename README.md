@@ -1,53 +1,36 @@
-SafeBuilding BD
+# SafeBuilding BD
 
-A Building Safety and Maintenance Platform for Bangladesh
+A building safety and maintenance platform prototype for Bangladesh.
 
-SafeBuilding BD is a prototype designed to help residents and building owners report building defects, coordinate professional inspections, manage repair requests, and maintain digital building records.
+## Run the prototype
+1. Download or clone this repository.
+2. Open `index.html` or `SafeBuildingBD.html` in Chrome or another modern browser.
+3. The prototype always opens at the public welcome/home screen, even if a demo account was used in an earlier session.
 
-Key Features
+## Demo access
+**We recommend exploring the prototype using the available demo accounts.**
 
-Defect Reporting: Report building issues with photos and descriptions.
+- Creating a new account is not connected to a database yet.
+- Joining as a professional is not connected to a database yet.
+- Use the demo accounts to explore the role-based dashboards and features.
 
-Role-Based Dashboards: Separate interfaces for tenants, owners, engineers, maintenance workers, service companies, and administrators.
+## Main features
+- Role-based dashboards for tenants, owners, engineers, maintenance workers, service companies, and administrators.
+- Building defect reporting and case tracking.
+- Building records and maintenance workflows.
+- English and Bangla interface support.
 
-Case Tracking: Monitor reported defects and their progress.
+## Technical notes
+- Self-contained HTML prototype with embedded CSS and JavaScript.
+- Demo state is stored locally in the browser; it is not shared or synchronized with a server/database.
+- Existing browser demo data is retained, but a previous signed-in session is cleared each time the file is opened.
+- OTP is simulated; use `1234`.
 
-Building Records: Maintain organized records of reported issues and maintenance activities.
+## Safety notice
+This is a demonstration prototype, not a safety certification or a replacement for inspection by a qualified engineer.
 
-AI-Assisted Screening (Proposed): Preliminary defect screening to support, not replace, professional engineering assessments.
+## Project status
+Early-stage prototype developed for **AetherMind 2026 – Category 2.5**. Some workflows are demonstrative and are not connected to a production backend.
 
-Demo Access
-
-We recommend exploring the prototype using the available demo accounts.
-
-Please note:
-
-Creating a new account is not connected to a database yet.
-
-Joining as a professional is also not database-connected.
-
-Use the demo accounts to explore the different role-based dashboards and available features.
-
-Important Safety Note
-
-SafeBuilding BD is a prototype. Its AI-assisted screening is intended for preliminary guidance only and does not certify building safety or replace inspections by qualified engineers.
-
-Project Status
-
-This project is an early-stage prototype developed for AetherMind 2026 under Category 2.5.
-
-Some features are demonstrative or proposed for future development and are not yet fully integrated.
-
-Future Plans
-
-Database integration and secure authentication
-
-Professional engineer verification
-
-AI-based defect screening improvements
-
-Repair booking and service coordination
-
-Maintenance reminders and notifications
-
-SafeBuilding BD — Making building safety and maintenance more accessible in Bangladesh.
+---
+**SafeBuilding BD — Making building safety and maintenance more accessible in Bangladesh.**

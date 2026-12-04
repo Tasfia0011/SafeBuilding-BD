@@ -1,0 +1,18 @@
+SafeBuilding BD – Updated Prototype
+
+Open SafeBuildingBD.html in a modern browser.
+
+Latest focused change:
+- The standard Create Account flow now offers only Tenant, Administration, and Landlord / Owner.
+- Engineer, maintenance worker, and service company registration remain exclusively in the public For Professionals section.
+- Engineer, maintenance worker, service company and administrator panels no longer have a Services tab. Maintenance workers and service companies have a new Assigned Works tab.
+- Create Account always shows only the standard roles, even after visiting Join as a Professional.
+- Case pages (tenant, landlord, administrator) show a "What happens if this is ignored" accountability timeline: Day 0 complaint, Day 1 triage and admin review, Day 2 landlord notified, Day 7 formal non-repair record, Day 7+ shared with the building committee and optionally the tenant. Landlords can record that action has started.
+- Right after a tenant files a complaint, the process timeline with a live 7-day countdown appears beneath it, and countdown chips show in the case lists. Landlords get a Tenant Complaints panel; administrators get Landlord Compliance, where they can send reminder, formal warning or committee escalation notices to the landlord.
+- The rest of the prototype and its existing building-management, tenant My Building, correction-request, and professional approval flows are unchanged.
+
+Prototype notes:
+- Data is stored in this browser using localStorage; it is not synced to a server.
+- OTP is simulated; use 1234.
+- Account approval, notifications, and credential verification are simulated.
+- This is a demonstration prototype, not a safety certification, inspection service, or emergency-response system.
