@@ -32,5 +32,14 @@ This is a demonstration prototype, not a safety certification or a replacement f
 ## Project status
 Early-stage prototype developed for **AetherMind 2026 – Category 2.5**. Some workflows are demonstrative and are not connected to a production backend.
 
+## Credits & Ownership
+- Developed by Team Powerpuff Girls.
+- Third-party libraries, tools, and resources are credited where applicable.
+- AI-assisted development tools were used where applicable.
+
+## Project Transparency
+- Clearly distinguish implemented features from proposed features.
+- Do not claim functionality that isn't currently implemented.
+
 ---
 **SafeBuilding BD — Making building safety and maintenance more accessible in Bangladesh.**
